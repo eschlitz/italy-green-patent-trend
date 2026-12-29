@@ -1,0 +1,24 @@
+DATA SOURCES
+============
+
+Source:    Italian Patent and Trademark Office (UIBM), public database
+Link:      https://www.uibm.gov.it/bancadati/
+Search:    by IPC class, separately for patents and utility models
+
+FILES (in data/raw/, original Italian names)
+
+- brevetti_<class>.csv    patent applications,        e.g. brevetti_B65F.csv
+- modelli_<class>.csv     utility model applications, e.g. modelli_G01R.csv
+
+The scripts read the IPC class from the file name. Fields are separated by "|".
+
+VARIABLES
+
+NUMERO DOMANDA          application number (not used)
+DATA DEPOSITO           filing date, dd/mm/yyyy
+DATA PUBBLICAZIONE      publication date (not used)
+STATO DOMANDA           application status
+TITOLO, DESCRIZIONE     title and description (not used)
+RICHIEDENTE/TITOLARE    applicant or owner; joint applicants separated by ";"
+
+Coverage:  only the main IPC classes linked to green technologies
